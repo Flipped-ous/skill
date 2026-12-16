@@ -1,0 +1,4 @@
+interface:
+  display_name: "做流程图"
+  short_description: "绘制黑字白底的程序流程图和硬件接线图，合成到浅灰网格画布"
+  default_prompt: "使用 $make-flowchart 按我的模板制作流程图，先画白底黑框图，再合成到浅灰网格画布。"
